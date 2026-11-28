@@ -104,3 +104,5 @@ These are observational associations; residual confounding cannot be excluded.
 | No-skill baseline | 0.500 | 0.090 |
 
 Both models identify readmissions about 1.6x better than chance. The more flexible tree model added no discrimination, suggesting the available variables carry mostly additive signal; the simpler, interpretable logistic model is preferred. Test-set results to follow.
+
+| 2026-11-28 | Final model: class-weighted logistic regression, chosen before test-set evaluation. Rationale: identical validation performance to gradient-boosted trees (AUROC 0.644 vs 0.644; PR-AUC 0.146 vs 0.147) and fully interpretable. Test set evaluated once; metrics reported with 95% bootstrap CIs (1,000 resamples, seed 42). | Model selection fixed before touching the test set. |
