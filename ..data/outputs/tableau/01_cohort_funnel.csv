@@ -1,0 +1,5 @@
+step_order,step,n
+1,All hospital encounters,101766
+2,Removed: died or hospice,99343
+3,Removed: unknown sex,99340
+4,One encounter per patient,69987

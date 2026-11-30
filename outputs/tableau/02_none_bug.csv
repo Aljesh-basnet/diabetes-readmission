@@ -1,0 +1,5 @@
+loading,order,category,records
+Default loading,1,Treated as missing (wrong),84748
+Default loading,1,Test results,17018
+Corrected loading,2,Not tested (correct),84748
+Corrected loading,2,Test results,17018
